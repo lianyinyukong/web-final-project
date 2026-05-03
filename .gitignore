@@ -1,0 +1,6 @@
+```text
+    .env
+    __pycache__/
+    venv/
+    *.pyc
+    ```
